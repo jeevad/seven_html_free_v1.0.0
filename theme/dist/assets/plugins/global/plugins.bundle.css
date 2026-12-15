@@ -25835,8 +25835,8 @@ readers do not read off random characters that represent icons */
   font-weight: 500;
 }
 .select2-container--bootstrap5 .select2-selection--multiple:not(.form-select-sm):not(.form-select-lg) {
-  padding-top: calc((1.5rem + 2px - 0.8rem) / 2);
-  padding-bottom: calc((1.5rem + 2px - 0.8rem) / 2);
+  padding-top: calc((1.5rem + calc(1px * 2) - 0.8rem) / 2);
+  padding-bottom: calc((1.5rem + calc(1px * 2) - 0.8rem) / 2);
 }
 .select2-container--bootstrap5 .select2-selection--multiple:not(.form-select-sm):not(.form-select-lg) .select2-selection__choice {
   border-radius: 0.4rem;
@@ -25855,12 +25855,12 @@ readers do not read off random characters that represent icons */
 .select2-container--bootstrap5 .select2-selection--multiple:not(.form-select-sm):not(.form-select-lg) .select2-search.select2-search--inline .select2-search__field {
   padding-top: 0;
   padding-bottom: 0;
-  margin-top: calc(0.75rem - (1.5rem + 2px - 0.8rem) / 2);
-  margin-bottom: calc(0.75rem - (1.5rem + 2px - 0.8rem) / 2);
+  margin-top: calc(0.75rem - (1.5rem + calc(1px * 2) - 0.8rem) / 2);
+  margin-bottom: calc(0.75rem - (1.5rem + calc(1px * 2) - 0.8rem) / 2);
 }
 .select2-container--bootstrap5 .select2-selection--multiple.form-select-lg {
-  padding-top: calc((1.65rem + 2px - 0.8rem) / 2);
-  padding-bottom: calc((1.65rem + 2px - 0.8rem) / 2);
+  padding-top: calc((1.65rem + calc(1px * 2) - 0.8rem) / 2);
+  padding-bottom: calc((1.65rem + calc(1px * 2) - 0.8rem) / 2);
 }
 .select2-container--bootstrap5 .select2-selection--multiple.form-select-lg .select2-selection__choice {
   border-radius: 0.4rem;
@@ -25879,12 +25879,12 @@ readers do not read off random characters that represent icons */
 .select2-container--bootstrap5 .select2-selection--multiple.form-select-lg .select2-search.select2-search--inline .select2-search__field {
   padding-top: 0;
   padding-bottom: 0;
-  margin-top: calc(0.825rem - (1.65rem + 2px - 0.8rem) / 2);
-  margin-bottom: calc(0.825rem - (1.65rem + 2px - 0.8rem) / 2);
+  margin-top: calc(0.825rem - (1.65rem + calc(1px * 2) - 0.8rem) / 2);
+  margin-bottom: calc(0.825rem - (1.65rem + calc(1px * 2) - 0.8rem) / 2);
 }
 .select2-container--bootstrap5 .select2-selection--multiple.form-select-sm {
-  padding-top: calc((1.1rem + 2px - 0.6rem) / 2);
-  padding-bottom: calc((1.1rem + 2px - 0.6rem) / 2);
+  padding-top: calc((1.1rem + calc(1px * 2) - 0.6rem) / 2);
+  padding-bottom: calc((1.1rem + calc(1px * 2) - 0.6rem) / 2);
 }
 .select2-container--bootstrap5 .select2-selection--multiple.form-select-sm .select2-selection__choice {
   border-radius: 0.4rem;
@@ -25903,8 +25903,8 @@ readers do not read off random characters that represent icons */
 .select2-container--bootstrap5 .select2-selection--multiple.form-select-sm .select2-search.select2-search--inline .select2-search__field {
   padding-top: 0;
   padding-bottom: 0;
-  margin-top: calc(0.55rem - (1.1rem + 2px - 0.6rem) / 2);
-  margin-bottom: calc(0.55rem - (1.1rem + 2px - 0.6rem) / 2);
+  margin-top: calc(0.55rem - (1.1rem + calc(1px * 2) - 0.6rem) / 2);
+  margin-bottom: calc(0.55rem - (1.1rem + calc(1px * 2) - 0.6rem) / 2);
 }
 .select2-container--bootstrap5 .select2-dropdown {
   border: 0;

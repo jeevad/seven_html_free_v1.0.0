@@ -134,3 +134,9 @@
 		}
 	}
 }
+// Bootstrap 5.3: .nav-link overrides font-size/weight with undefined CSS variables when
+// combined with .btn (e.g. aside icon buttons), which breaks em-based sizing. Keep the button values.
+.nav-link.btn {
+	font-size: var(--#{$prefix}btn-font-size);
+	font-weight: var(--#{$prefix}btn-font-weight);
+}

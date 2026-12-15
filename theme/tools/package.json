@@ -19,7 +19,7 @@
         "apexcharts": "^3.27.3",
         "autosize": "^5.0.1",
         "axios": "^0.21.1",
-        "bootstrap": "5.1.1",
+        "bootstrap": "5.3.9",
         "bootstrap-icons": "^1.5.0",
         "bootstrap-maxlength": "^1.10.1",
         "bootstrap-multiselectsplitter": "^1.0.4",
